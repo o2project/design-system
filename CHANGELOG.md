@@ -1,3 +1,9 @@
+## [1.5.127](https://github.com/o2project/design-system/compare/v1.5.126...v1.5.127) (2026-11-29)
+
+### 📚 Some changes
+
+* **deps:** update dependency @types/node to v26.6.11 ([#199](https://github.com/o2project/design-system/issues/199)) ([4682061](https://github.com/o2project/design-system/commit/468206114b2dedb8ad924f8bdf56b12c42e92577))
+
 ## [1.5.126](https://github.com/o2project/design-system/compare/v1.5.125...v1.5.126) (2026-11-29)
 
 ### 📚 Some changes
