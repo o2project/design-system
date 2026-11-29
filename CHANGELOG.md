@@ -1,3 +1,9 @@
+## [1.5.126](https://github.com/o2project/design-system/compare/v1.5.125...v1.5.126) (2026-11-29)
+
+### 📚 Some changes
+
+* **deps:** update dependency @types/react to v19.3.3 ([#196](https://github.com/o2project/design-system/issues/196)) ([e9d60b4](https://github.com/o2project/design-system/commit/e9d60b458aa1eb547cfff27f0b86a9d239e7cc46))
+
 ## [1.5.125](https://github.com/o2project/design-system/compare/v1.5.124...v1.5.125) (2026-11-28)
 
 ### 📚 Some changes
