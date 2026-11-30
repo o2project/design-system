@@ -1,3 +1,9 @@
+## [1.5.128](https://github.com/o2project/design-system/compare/v1.5.127...v1.5.128) (2026-11-30)
+
+### 📚 Some changes
+
+* **deps:** update dependency eslint to v10.15.0 ([c1dc265](https://github.com/o2project/design-system/commit/c1dc26513c9f9c3a508ccf4252d45f822aad223c))
+
 ## [1.5.127](https://github.com/o2project/design-system/compare/v1.5.126...v1.5.127) (2026-11-29)
 
 ### 📚 Some changes
