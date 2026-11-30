@@ -1,3 +1,9 @@
+## [1.5.129](https://github.com/o2project/design-system/compare/v1.5.128...v1.5.129) (2026-11-30)
+
+### 📚 Some changes
+
+* **deps:** update dependency eslint-config-prettier to v10.1.9 ([#200](https://github.com/o2project/design-system/issues/200)) ([ba9d211](https://github.com/o2project/design-system/commit/ba9d211a791f7c548d6a89c98ee038efba15b626))
+
 ## [1.5.128](https://github.com/o2project/design-system/compare/v1.5.127...v1.5.128) (2026-11-30)
 
 ### 📚 Some changes
