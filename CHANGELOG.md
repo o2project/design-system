@@ -1,3 +1,9 @@
+## [1.5.130](https://github.com/o2project/design-system/compare/v1.5.129...v1.5.130) (2026-11-30)
+
+### 📚 Some changes
+
+* **deps:** update dependency postcss to v8.5.34 ([aff0497](https://github.com/o2project/design-system/commit/aff0497d4208d4ac924e76bd0564b7530376f117))
+
 ## [1.5.129](https://github.com/o2project/design-system/compare/v1.5.128...v1.5.129) (2026-11-30)
 
 ### 📚 Some changes
