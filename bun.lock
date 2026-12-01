@@ -9,7 +9,7 @@
       },
       "devDependencies": {
         "@eslint/js": "10.0.1",
-        "@kubosho/configs": "6.6.3",
+        "@kubosho/configs": "6.6.4",
         "@semantic-release/changelog": "7.0.0",
         "@semantic-release/commit-analyzer": "13.0.1",
         "@semantic-release/git": "11.0.1",
@@ -202,7 +202,7 @@
 
     "@keyv/serialize": ["@keyv/serialize@1.1.1", "", {}, "sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA=="],
 
-    "@kubosho/configs": ["@kubosho/configs@6.6.3", "", { "dependencies": { "globals": "17.14.0" } }, "sha512-0j0VZajMkj8T/7n+0aezUy+KQn4subYut8cBY3q55yr1C2ClDaX4eM1MwN+ADJ6ptEenh7kEZK2D2+bZDx3qTA=="],
+    "@kubosho/configs": ["@kubosho/configs@6.6.4", "", { "dependencies": { "globals": "17.14.0" } }, "sha512-wdrrobu1K7fd6tGla+/7tuIWxCFJQemuP5rqzFm87bHuTZXyppSQMN+wAHrsiD5LzZ4znTB4vr3WFD3XKbmPYw=="],
 
     "@mdx-js/react": ["@mdx-js/react@3.1.1", "", { "dependencies": { "@types/mdx": "^2.0.0" }, "peerDependencies": { "@types/react": ">=16", "react": ">=16" } }, "sha512-f++rKLQgUVYDAtECQ6fn/is15GkEH9+nZPM3MS0RcxVqoTfawHvDlSCH7JbMhAM6uJ32v3eXLvLmLvjGu7PTQw=="],
 
