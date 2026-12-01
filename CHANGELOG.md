@@ -1,3 +1,9 @@
+## [1.5.131](https://github.com/o2project/design-system/compare/v1.5.130...v1.5.131) (2026-12-01)
+
+### 📚 Some changes
+
+* **deps:** update dependency @kubosho/configs to v6.6.4 ([#202](https://github.com/o2project/design-system/issues/202)) ([11dbd27](https://github.com/o2project/design-system/commit/11dbd279be75ff33070af71f5c2a10487e14ddfb))
+
 ## [1.5.130](https://github.com/o2project/design-system/compare/v1.5.129...v1.5.130) (2026-11-30)
 
 ### 📚 Some changes
