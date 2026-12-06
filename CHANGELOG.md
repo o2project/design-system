@@ -1,3 +1,11 @@
+## [1.5.134](https://github.com/o2project/design-system/compare/v1.5.133...v1.5.134) (2026-12-06)
+
+### 📚 Some changes
+
+* **deps:** update actions/setup-node action to v7.2.0 ([94008ef](https://github.com/o2project/design-system/commit/94008ef4d1b297dfb1f0f40291ecab47a212d739))
+* **deps:** update dependency eslint to v10.16.0 ([050140c](https://github.com/o2project/design-system/commit/050140c1b478f477b006226de8708d8fd4e491fc))
+* **deps:** update storybook monorepo to v11 ([51e678c](https://github.com/o2project/design-system/commit/51e678c466715ee56926bee203950ab176e13a1e))
+
 ## [1.5.133](https://github.com/o2project/design-system/compare/v1.5.132...v1.5.133) (2026-12-06)
 
 ### 📚 Some changes
