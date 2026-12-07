@@ -29,6 +29,10 @@
   "keywords": [],
   "author": "O2 Project",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/o2project/design-system.git"
+  },
   "dependencies": {
     "tailwindcss": "4.3.5"
   },
