@@ -48,17 +48,21 @@ export function generateTailwindTheme(
     const value = token.resolvedOklch || token.resolvedHex || token.value;
     lines.push(`  --color-${varName}: ${value};`);
   }
+  lines.push('}');
   lines.push('');
 
-  // Dark mode (nested within @theme)
+  lines.push('@layer theme {');
   lines.push('  @media (prefers-color-scheme: dark) {');
+  lines.push('    :root,');
+  lines.push('    :host {');
 
   for (const token of darkTokens) {
     const varName = formatSemanticVarName(token.path);
     const value = token.resolvedOklch || token.resolvedHex || token.value;
-    lines.push(`    --color-${varName}: ${value};`);
+    lines.push(`      --color-${varName}: ${value};`);
   }
 
+  lines.push('    }');
   lines.push('  }');
   lines.push('}');
   lines.push('');
