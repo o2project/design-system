@@ -1,3 +1,9 @@
+## [1.5.137](https://github.com/o2project/design-system/compare/v1.5.136...v1.5.137) (2026-12-07)
+
+### 📚 Some changes
+
+* **deps:** update dependency eslint-import-resolver-typescript to v4.4.6 ([8b0bdd1](https://github.com/o2project/design-system/commit/8b0bdd1bccd78fa5ce7afa533cbab2771f152e86))
+
 ## [1.5.136](https://github.com/o2project/design-system/compare/v1.5.135...v1.5.136) (2026-12-07)
 
 ### 🐛 Bug Fixes
