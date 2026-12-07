@@ -1,3 +1,9 @@
+## [1.5.136](https://github.com/o2project/design-system/compare/v1.5.135...v1.5.136) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* **colors:** move Tailwind dark mode tokens out of [@theme](https://github.com/theme) ([52ba2ae](https://github.com/o2project/design-system/commit/52ba2aee785ac2a217c845dbb3c09dde3034fe25))
+
 ## [1.5.135](https://github.com/o2project/design-system/compare/v1.5.134...v1.5.135) (2026-12-06)
 
 ### 📚 Some changes
