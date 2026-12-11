@@ -1,3 +1,9 @@
+## [1.5.138](https://github.com/o2project/design-system/compare/v1.5.137...v1.5.138) (2026-12-11)
+
+### 📚 Some changes
+
+* **deps:** update dependency semantic-release to v26.0.2 ([#211](https://github.com/o2project/design-system/issues/211)) ([ba43dda](https://github.com/o2project/design-system/commit/ba43dda988a9b30f2bd29f99d83830cbb697a389))
+
 ## [1.5.137](https://github.com/o2project/design-system/compare/v1.5.136...v1.5.137) (2026-12-07)
 
 ### 📚 Some changes
