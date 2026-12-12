@@ -1,3 +1,10 @@
+## [1.5.140](https://github.com/o2project/design-system/compare/v1.5.139...v1.5.140) (2026-12-12)
+
+### 📚 Some changes
+
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([e4b9754](https://github.com/o2project/design-system/commit/e4b975431a6cfc09971570f9efc7523a83f57ad6))
+* **deps:** update dependency typescript-eslint to v8.75.0 ([d4eeccf](https://github.com/o2project/design-system/commit/d4eeccff388fe09b2a0b46dc84b0f27249560101))
+
 ## [1.5.139](https://github.com/o2project/design-system/compare/v1.5.138...v1.5.139) (2026-12-11)
 
 ### 📚 Some changes
