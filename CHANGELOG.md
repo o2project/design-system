@@ -1,3 +1,9 @@
+## [1.5.142](https://github.com/o2project/design-system/compare/v1.5.141...v1.5.142) (2026-12-14)
+
+### 📚 Some changes
+
+* **deps:** update storybook monorepo to v11.0.4 ([#216](https://github.com/o2project/design-system/issues/216)) ([a8e7425](https://github.com/o2project/design-system/commit/a8e7425586b99ce584616c455f4b1bd9bf9ce3c1))
+
 ## [1.5.141](https://github.com/o2project/design-system/compare/v1.5.140...v1.5.141) (2026-12-13)
 
 ### 📚 Some changes
