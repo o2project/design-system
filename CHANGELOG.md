@@ -1,3 +1,9 @@
+## [1.5.145](https://github.com/o2project/design-system/compare/v1.5.144...v1.5.145) (2026-12-16)
+
+### 📚 Some changes
+
+* **deps:** update dependency tsx to v4.23.16 ([#220](https://github.com/o2project/design-system/issues/220)) ([8589efb](https://github.com/o2project/design-system/commit/8589efb404bb8ce7078f2be0d731151ffaf8f934))
+
 ## [1.5.144](https://github.com/o2project/design-system/compare/v1.5.143...v1.5.144) (2026-12-15)
 
 ### 📚 Some changes
