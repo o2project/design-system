@@ -1,3 +1,9 @@
+## [1.5.146](https://github.com/o2project/design-system/compare/v1.5.145...v1.5.146) (2026-12-17)
+
+### 📚 Some changes
+
+* **deps:** update dependency prettier to v3.10.3 ([#223](https://github.com/o2project/design-system/issues/223)) ([d4a4742](https://github.com/o2project/design-system/commit/d4a4742d97cea1578937837a7bd9a3f00c4fc17c))
+
 ## [1.5.145](https://github.com/o2project/design-system/compare/v1.5.144...v1.5.145) (2026-12-16)
 
 ### 📚 Some changes
