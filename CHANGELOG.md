@@ -1,3 +1,12 @@
+## [1.5.148](https://github.com/o2project/design-system/compare/v1.5.147...v1.5.148) (2026-12-19)
+
+### 📚 Some changes
+
+* **deps:** update dependency @kubosho/configs to v6.7.0 ([8be71b1](https://github.com/o2project/design-system/commit/8be71b1c33d40232270c401b10010b1d4401f2a2))
+* **deps:** update dependency eslint to v10.17.0 ([106abae](https://github.com/o2project/design-system/commit/106abae013b8d0f2f181092638da6f4c0d09667d))
+* **deps:** update dependency typescript-eslint to v8.76.0 ([fb3f398](https://github.com/o2project/design-system/commit/fb3f398b6f3cd771ac354ec2bd9a1fadb8849384))
+* **deps:** update storybook monorepo to v11.0.6 ([ab7cd90](https://github.com/o2project/design-system/commit/ab7cd90442bb5aebadb4328b13a812e9a599c2f6))
+
 ## [1.5.147](https://github.com/o2project/design-system/compare/v1.5.146...v1.5.147) (2026-12-18)
 
 ### 📚 Some changes
