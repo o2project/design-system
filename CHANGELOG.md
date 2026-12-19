@@ -1,3 +1,9 @@
+## [1.5.149](https://github.com/o2project/design-system/compare/v1.5.148...v1.5.149) (2026-12-19)
+
+### 📚 Some changes
+
+* **deps:** update semantic-release monorepo ([54f484f](https://github.com/o2project/design-system/commit/54f484f09555bbf59a94207c99f3c76478fc88c8))
+
 ## [1.5.148](https://github.com/o2project/design-system/compare/v1.5.147...v1.5.148) (2026-12-19)
 
 ### 📚 Some changes
