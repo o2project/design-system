@@ -9,7 +9,7 @@
       },
       "devDependencies": {
         "@eslint/js": "10.0.1",
-        "@kubosho/configs": "6.7.0",
+        "@kubosho/configs": "6.7.3",
         "@semantic-release/changelog": "8.0.0",
         "@semantic-release/commit-analyzer": "14.0.0",
         "@semantic-release/git": "12.0.0",
@@ -168,7 +168,7 @@
 
     "@keyv/serialize": ["@keyv/serialize@1.1.1", "", {}, "sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA=="],
 
-    "@kubosho/configs": ["@kubosho/configs@6.7.0", "", { "dependencies": { "globals": "17.14.0" } }, "sha512-Ek+Z3+ByCNK3hiZJMX4bowiBof7akdyu0xPXB03y5N1h7mdwH+H/sWwRkn7qwbKKbaKYprrOEbamMNFLEwtu/g=="],
+    "@kubosho/configs": ["@kubosho/configs@6.7.3", "", { "dependencies": { "globals": "17.15.0" } }, "sha512-lwOuofd5iNpp8NUZElDPt8v7vGrV4gmEHc7nLrQYUDyiolHpKCMWALtTXlARvuTHTrQSgSEd70zKDF2Uq8GQiw=="],
 
     "@mdx-js/react": ["@mdx-js/react@3.1.1", "", { "dependencies": { "@types/mdx": "^2.0.0" }, "peerDependencies": { "@types/react": ">=16", "react": ">=16" } }, "sha512-f++rKLQgUVYDAtECQ6fn/is15GkEH9+nZPM3MS0RcxVqoTfawHvDlSCH7JbMhAM6uJ32v3eXLvLmLvjGu7PTQw=="],
 
@@ -754,7 +754,7 @@
 
     "glob-parent": ["glob-parent@6.0.2", "", { "dependencies": { "is-glob": "^4.0.3" } }, "sha512-XxwI8EOhVQgWp6iDL+3b0r86f4d6AX6zSU55HfB4ydCEuXLXc5FcYeOu+nnGftS4TEju/11rt4KJPTMgbfmv4A=="],
 
-    "globals": ["globals@17.14.0", "", {}, "sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg=="],
+    "globals": ["globals@17.15.0", "", {}, "sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q=="],
 
     "globalthis": ["globalthis@1.0.4", "", { "dependencies": { "define-properties": "^1.2.1", "gopd": "^1.0.1" } }, "sha512-DpLKbNU4WylpxJykQujfCcwYWiV/Jhm50Goo0wrVILAv5jOr9d+H+UR3PhSCD2rCCEIg0uc+G+muBTwD54JhDQ=="],
 
