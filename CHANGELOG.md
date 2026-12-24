@@ -1,3 +1,9 @@
+## [1.5.153](https://github.com/o2project/design-system/compare/v1.5.152...v1.5.153) (2026-12-24)
+
+### 📚 Some changes
+
+* **deps:** update dependency bun to v1.5.0 ([697f2fd](https://github.com/o2project/design-system/commit/697f2fd5a3d8521a073c138a8ae7d15008cec209))
+
 ## [1.5.152](https://github.com/o2project/design-system/compare/v1.5.151...v1.5.152) (2026-12-23)
 
 ### 📚 Some changes
