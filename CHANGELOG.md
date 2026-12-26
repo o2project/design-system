@@ -1,3 +1,10 @@
+## [1.5.155](https://github.com/o2project/design-system/compare/v1.5.154...v1.5.155) (2026-12-26)
+
+### 📚 Some changes
+
+* **deps:** update dependency typescript-eslint to v8.77.0 ([fc3c617](https://github.com/o2project/design-system/commit/fc3c617f5559cac54c4e954d13dd3744118f19a2))
+* **deps:** update storybook monorepo to v11.1.0 ([90679f9](https://github.com/o2project/design-system/commit/90679f90b8fb8cee78d966b32b1a9f85aa7d1672))
+
 ## [1.5.154](https://github.com/o2project/design-system/compare/v1.5.153...v1.5.154) (2026-12-26)
 
 ### 📚 Some changes
